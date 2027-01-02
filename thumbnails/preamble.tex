@@ -17,7 +17,7 @@
 \newcommand{\makecenter}[4]
     {\put(#1,#2){\makebox(0,0){\resizebox{#3}{!}{#4}}}}
 
-\newcommand{\problemOfTheDay}[3]
+\newcommand{\problemOfTheDay}[4]
 {\shipout\hbox{%
     \begin{picture}(640,360)
         \color{Sepia}
@@ -31,17 +31,12 @@
         \put(35,300){\rule{570bp}{1bp}}
 
         \color{Black}
-        \makecenter{320}{200}{560bp}{$\displaystyle #2$}
+        \makecenter{320}{260}{420bp}{\textbf{#2}}
+        \makecenter{320}{160}{530bp}{$\displaystyle #3$}
 
         \color{ForestGreen}
-        \makecenter{320}{80}{470bp}{\textit{#3}}
+        \makecenter{320}{50}{450bp}{\textit{#4}}
     \end{picture}%
 }}
-\newcommand{\longPOTD}[2]{
-    \begin{gathered}
-        \scriptstyle #1 \\[3pt]
-        \displaystyle #2
-    \end{gathered}%
-}
 
 
