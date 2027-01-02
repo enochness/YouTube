@@ -1,0 +1,47 @@
+\usepackage{amsmath,amssymb}
+\usepackage{palatino}
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+
+\setlength{\paperwidth}{640bp}
+\setlength{\paperheight}{360bp}
+\pdfpagewidth=\paperwidth
+\pdfpageheight=\paperheight
+\pdfhorigin=0pt
+\pdfvorigin=0pt
+\setlength{\unitlength}{1bp}
+
+
+\newcommand{\mathemph}[1]{\textcolor{WildStrawberry}{#1}}
+
+\newcommand{\makecenter}[4]
+    {\put(#1,#2){\makebox(0,0){\resizebox{#3}{!}{#4}}}}
+
+\newcommand{\problemOfTheDay}[3]
+{\shipout\hbox{%
+    \begin{picture}(640,360)
+        \color{Sepia}
+        \put(35,310)
+            {\resizebox{190bp}{!}{\textsc{Problem of the Day}}}
+
+        \color{gray}
+        \put(525,310){\resizebox{80bp}{!}{Day #1/100}}
+
+        \color{Sepia}
+        \put(35,300){\rule{570bp}{1bp}}
+
+        \color{Black}
+        \makecenter{320}{200}{560bp}{$\displaystyle #2$}
+
+        \color{ForestGreen}
+        \makecenter{320}{80}{470bp}{\textit{#3}}
+    \end{picture}%
+}}
+\newcommand{\longPOTD}[2]{
+    \begin{gathered}
+        \scriptstyle #1 \\[3pt]
+        \displaystyle #2
+    \end{gathered}%
+}
+
+
